@@ -66,7 +66,7 @@ const Career = () => {
               <div className="bg-blue-900   text-blue-400   h-18 w-18 py-3 px-3 rounded-full">
                 {info.icon}
               </div>
-              <p className="text-[100px] md:text-[18px]">{info.text}</p>
+              <p className="text-[100px] md:text-[19px]">{info.text}</p>
             </div>
           ))}
         </div>
