@@ -1,5 +1,5 @@
 import React from "react";
-import img1 from "../assets/Image.png"
+import image from "../assets/image.png"
 import { FiPhoneCall, FiArrowUpRight } from "react-icons/fi";
 
 function HeroSection() {
@@ -47,7 +47,7 @@ function HeroSection() {
 
         <div className="flex-1 mt-10 md:mt-0 flex justify-center">
           <img
-            src={img1}
+            src={image}
             alt="Digital Marketing"
             className="w-[400px] md:max-w-lg"
           />
