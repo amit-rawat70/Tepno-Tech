@@ -4,7 +4,7 @@ import career1 from '../assets/career1.webp';
 import career2 from '../assets/career2.webp';
 import career3 from '../assets/career3.webp';
 // import career4 from '../assets/career4.webp';
-import career4 from '../assets/career4.webp'
+// import career4 from '../assets/career4.webp'
 const jobPositions = [
   {
     title: 'Digital Marketing Executive',
@@ -19,10 +19,10 @@ const jobPositions = [
     title: 'Sales Executive',
     image: career3,
   },
-  {
-    title: 'Sales Executive',
-    image: career4,
-  },
+  // {
+  //   title: 'Sales Executive',
+  //   image: career4,
+  // },
 ];
 
 const contactInfo = [
